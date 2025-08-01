@@ -1,0 +1,1 @@
+*{margin:0;padding:0}body{height:100vh;padding:40px;width:100%}body ul,body ul.header{list-style-type:none}body ul.header{display:flex;gap:24px}body ul.header li{flex:1}body ul.header li a{color:#333;font-size:2rem;text-decoration:none}body ul.header li a.active{color:#942a2a}body ul.header li a:hover{text-decoration:underline}
